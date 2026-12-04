@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-04T07:09:44.250Z",
+  "updated": "2026-12-04T19:03:52.438Z",
   "window": {
     "start": "2026-12-04",
     "end": "2026-12-31"
   },
   "cities": {
     "columbus": {
-      "events": 786,
+      "events": 797,
       "withPrice": 115,
-      "withImg": 487,
-      "withDesc": 677,
-      "wikipedia": 42,
+      "withImg": 500,
+      "withDesc": 691,
+      "wikipedia": 41,
       "sources": {
-        "Ticketmaster": 162,
-        "SeatGeek": 227,
-        "Downtown Columbus": 175,
+        "Ticketmaster": 161,
+        "SeatGeek": 222,
+        "Downtown Columbus": 189,
         "Columbus Commons": 34,
         "Columbus Rec & Parks": 9,
         "King Arts Complex": 21,
@@ -25,7 +25,7 @@
         "Ohio State Athletics": 15,
         "Visit Westerville": 239,
         "Easton Town Center": 3,
-        "New Albany": 57,
+        "New Albany": 58,
         "Hilliard": 2,
         "Worthington events": 6,
         "Worthington parks": 0,
@@ -42,11 +42,11 @@
       "events": 358,
       "withPrice": 95,
       "withImg": 61,
-      "withDesc": 225,
-      "wikipedia": 81,
+      "withDesc": 223,
+      "wikipedia": 79,
       "sources": {
         "Ticketmaster": 215,
-        "SeatGeek": 306,
+        "SeatGeek": 308,
         "Ohio City": 3,
         "Cleveland State Athletics": 5,
         "Curated": 0
@@ -80,14 +80,14 @@
       }
     },
     "akron": {
-      "events": 323,
+      "events": 322,
       "withPrice": 78,
       "withImg": 92,
-      "withDesc": 235,
-      "wikipedia": 62,
+      "withDesc": 234,
+      "wikipedia": 61,
       "sources": {
         "Ticketmaster": 157,
-        "SeatGeek": 210,
+        "SeatGeek": 208,
         "Summit Metro Parks": 42,
         "Akron Zips": 10,
         "Kent State Athletics": 5,
@@ -95,11 +95,11 @@
       }
     },
     "toledo": {
-      "events": 434,
+      "events": 435,
       "withPrice": 80,
       "withImg": 149,
-      "withDesc": 293,
-      "wikipedia": 116,
+      "withDesc": 294,
+      "wikipedia": 117,
       "sources": {
         "Ticketmaster": 270,
         "SeatGeek": 392,
