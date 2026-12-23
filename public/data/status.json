@@ -1,32 +1,32 @@
 {
-  "updated": "2026-12-22T17:33:27.025Z",
+  "updated": "2026-12-23T17:16:51.734Z",
   "window": {
-    "start": "2026-12-22",
-    "end": "2027-01-18"
+    "start": "2026-12-23",
+    "end": "2027-01-19"
   },
   "cities": {
     "columbus": {
-      "events": 469,
-      "withPrice": 74,
-      "withImg": 270,
-      "withDesc": 413,
+      "events": 473,
+      "withPrice": 70,
+      "withImg": 272,
+      "withDesc": 417,
       "wikipedia": 15,
       "sources": {
-        "Ticketmaster": 101,
-        "SeatGeek": 98,
-        "Downtown Columbus": 30,
+        "Ticketmaster": 97,
+        "SeatGeek": 97,
+        "Downtown Columbus": 57,
         "Columbus Commons": 28,
         "Columbus Rec & Parks": 2,
-        "King Arts Complex": 22,
-        "Ohio Craft Museum": 0,
+        "King Arts Complex": 21,
+        "Ohio Craft Museum": 2,
         "Columbus Symphony": 3,
-        "Franklin Park Conservatory": 22,
-        "Columbus Metro Parks": 4,
-        "Ohio State Athletics": 18,
-        "Visit Westerville": 167,
+        "Franklin Park Conservatory": 23,
+        "Columbus Metro Parks": 3,
+        "Ohio State Athletics": 17,
+        "Visit Westerville": 164,
         "Easton Town Center": 2,
-        "New Albany": 46,
-        "Hilliard": "error: HTTP 504",
+        "New Albany": 50,
+        "Hilliard": 3,
         "Worthington events": 10,
         "Worthington parks": 2,
         "Gahanna events": 1,
@@ -35,76 +35,75 @@
         "Grove City events": 2,
         "Grove City parks": 1,
         "Canal Winchester": 3,
-        "Curated": 10,
-        "Kept from last run": 2
+        "Curated": 10
       }
     },
     "cleveland": {
-      "events": 225,
-      "withPrice": 64,
-      "withImg": 52,
-      "withDesc": 143,
-      "wikipedia": 16,
+      "events": 221,
+      "withPrice": 63,
+      "withImg": 54,
+      "withDesc": 139,
+      "wikipedia": 15,
       "sources": {
-        "Ticketmaster": 167,
-        "SeatGeek": 180,
+        "Ticketmaster": 161,
+        "SeatGeek": 175,
         "Ohio City": 2,
         "Cleveland State Athletics": 10,
         "Curated": 0
       }
     },
     "cincinnati": {
-      "events": 169,
+      "events": 161,
       "withPrice": 22,
-      "withImg": 64,
-      "withDesc": 128,
-      "wikipedia": 31,
+      "withImg": 59,
+      "withDesc": 120,
+      "wikipedia": 30,
       "sources": {
-        "Ticketmaster": 122,
-        "SeatGeek": 133,
-        "Xavier Athletics": 7,
+        "Ticketmaster": 112,
+        "SeatGeek": 123,
+        "Xavier Athletics": 6,
         "Curated": 8
       }
     },
     "dayton": {
-      "events": 391,
-      "withPrice": 33,
-      "withImg": 331,
-      "withDesc": 373,
+      "events": 382,
+      "withPrice": 32,
+      "withImg": 323,
+      "withDesc": 363,
       "wikipedia": 13,
       "sources": {
-        "Ticketmaster": 58,
-        "SeatGeek": 69,
-        "Downtown Dayton": 308,
-        "Dayton Flyers": 7,
+        "Ticketmaster": 55,
+        "SeatGeek": 68,
+        "Downtown Dayton": 301,
+        "Dayton Flyers": 6,
         "Curated": 1
       }
     },
     "akron": {
-      "events": 159,
-      "withPrice": 60,
-      "withImg": 44,
-      "withDesc": 128,
-      "wikipedia": 14,
+      "events": 158,
+      "withPrice": 58,
+      "withImg": 46,
+      "withDesc": 129,
+      "wikipedia": 13,
       "sources": {
         "Ticketmaster": 83,
-        "SeatGeek": 67,
+        "SeatGeek": 66,
         "Summit Metro Parks": 32,
-        "Akron Zips": 6,
+        "Akron Zips": 7,
         "Kent State Athletics": 6,
         "Curated": 0
       }
     },
     "toledo": {
-      "events": 256,
-      "withPrice": 50,
-      "withImg": 79,
-      "withDesc": 156,
-      "wikipedia": 29,
+      "events": 257,
+      "withPrice": 51,
+      "withImg": 78,
+      "withDesc": 155,
+      "wikipedia": 30,
       "sources": {
-        "Ticketmaster": 162,
-        "SeatGeek": 205,
-        "Toledo Rockets": 8,
+        "Ticketmaster": 161,
+        "SeatGeek": 207,
+        "Toledo Rockets": 7,
         "Curated": 0
       }
     }
