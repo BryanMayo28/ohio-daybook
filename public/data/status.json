@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-24T17:16:11.984Z",
+  "updated": "2026-12-25T17:14:25.040Z",
   "window": {
-    "start": "2026-12-24",
-    "end": "2027-01-20"
+    "start": "2026-12-25",
+    "end": "2027-01-21"
   },
   "cities": {
     "columbus": {
-      "events": 473,
+      "events": 477,
       "withPrice": 68,
-      "withImg": 271,
-      "withDesc": 414,
-      "wikipedia": 15,
+      "withImg": 267,
+      "withDesc": 415,
+      "wikipedia": 19,
       "sources": {
-        "Ticketmaster": 95,
-        "SeatGeek": 97,
-        "Downtown Columbus": 57,
+        "Ticketmaster": 96,
+        "SeatGeek": 105,
+        "Downtown Columbus": 56,
         "Columbus Commons": 28,
-        "Columbus Rec & Parks": 2,
-        "King Arts Complex": 20,
+        "Columbus Rec & Parks": 3,
+        "King Arts Complex": 19,
         "Ohio Craft Museum": 2,
-        "Columbus Symphony": 4,
-        "Franklin Park Conservatory": 24,
+        "Columbus Symphony": 5,
+        "Franklin Park Conservatory": 25,
         "Columbus Metro Parks": 3,
         "Ohio State Athletics": 17,
-        "Visit Westerville": 161,
-        "Easton Town Center": 3,
-        "New Albany": 53,
+        "Visit Westerville": 158,
+        "Easton Town Center": 2,
+        "New Albany": 55,
         "Hilliard": 3,
         "Worthington events": 10,
         "Worthington parks": 2,
@@ -35,74 +35,74 @@
         "Grove City events": 2,
         "Grove City parks": 1,
         "Canal Winchester": 4,
-        "Curated": 9
+        "Curated": 8
       }
     },
     "cleveland": {
-      "events": 217,
-      "withPrice": 62,
+      "events": 222,
+      "withPrice": 63,
       "withImg": 53,
-      "withDesc": 137,
-      "wikipedia": 13,
+      "withDesc": 139,
+      "wikipedia": 14,
       "sources": {
-        "Ticketmaster": 158,
-        "SeatGeek": 172,
+        "Ticketmaster": 159,
+        "SeatGeek": 175,
         "Ohio City": 2,
         "Cleveland State Athletics": 11,
         "Curated": 0
       }
     },
     "cincinnati": {
-      "events": 153,
+      "events": 155,
       "withPrice": 23,
       "withImg": 57,
-      "withDesc": 116,
+      "withDesc": 117,
       "wikipedia": 29,
       "sources": {
-        "Ticketmaster": 106,
-        "SeatGeek": 116,
+        "Ticketmaster": 107,
+        "SeatGeek": 117,
         "Xavier Athletics": 6,
         "Curated": 7
       }
     },
     "dayton": {
-      "events": 372,
-      "withPrice": 32,
-      "withImg": 311,
-      "withDesc": 353,
+      "events": 369,
+      "withPrice": 34,
+      "withImg": 305,
+      "withDesc": 348,
       "wikipedia": 14,
       "sources": {
-        "Ticketmaster": 54,
-        "SeatGeek": 69,
-        "Downtown Dayton": 290,
+        "Ticketmaster": 57,
+        "SeatGeek": 72,
+        "Downtown Dayton": 284,
         "Dayton Flyers": 6,
         "Curated": 1
       }
     },
     "akron": {
-      "events": 161,
-      "withPrice": 59,
-      "withImg": 46,
-      "withDesc": 130,
-      "wikipedia": 11,
+      "events": 169,
+      "withPrice": 63,
+      "withImg": 50,
+      "withDesc": 138,
+      "wikipedia": 13,
       "sources": {
-        "Ticketmaster": 84,
-        "SeatGeek": 66,
-        "Summit Metro Parks": 32,
+        "Ticketmaster": 86,
+        "SeatGeek": 69,
+        "Summit Metro Parks": 36,
         "Akron Zips": 8,
         "Kent State Athletics": 7,
         "Curated": 0
       }
     },
     "toledo": {
-      "events": 258,
-      "withPrice": 50,
-      "withImg": 77,
-      "withDesc": 154,
-      "wikipedia": 29,
+      "events": 268,
+      "withPrice": 52,
+      "withImg": 78,
+      "withDesc": 160,
+      "wikipedia": 31,
       "sources": {
-        "Ticketmaster": 157,
-        "SeatGeek": 205,
+        "Ticketmaster": 158,
+        "SeatGeek": 214,
         "Toledo Rockets": 8,
         "Curated": 0
       }
